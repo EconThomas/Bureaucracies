@@ -1,15 +1,33 @@
 % table_iv_robust_crowex_short.tex --- IV robustness, Crow excluded (Table 5)
-% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/crow-reporting-20261122 (Crow reporting batch, November 22, 2026).
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
 % Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
-% Source: results_pass_outputs_expanded_sample/csv/task3_robustness.csv; baseline rows from task2_main_iv.csv
+% Source: results_pass_outputs_expanded_sample/csv/task3_robustness.csv and task2_main_iv.csv (Panels A and B)
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (Panel C: right-of-way rows of the unified batch; Panel D: Phase 1 t2f_comb_*.json)
 % include via: \estwide{table_iv_robust_crowex_short.tex}{4}{c}
  & Coefficient (SE) & WB $p$ & AR 95\% & $N$ \\
 \midrule
+\multicolumn{5}{l}{\textit{Panel A. Other ownership measures}} \\
+$\sqrt{\text{owners}}$ (eq.~5) & $-$0.0141 (0.0051) & 0.023 & [-0.026, -0.002] & 6,337 \\
+$\ln(\text{owners})$ & $-$0.0334 (0.0123) & 0.024 & [-0.061, -0.004] & 6,337 \\
+$s_{\max}$ & 0.4016 (0.1456) & 0.020 & [0.061, 0.684] & 6,337 \\
+$1/s_{\max}$ & $-$0.0326 (0.0120) & 0.020 & [-0.058, -0.005] & 6,337 \\
+Top five owners' cumulative share & 0.2462 (0.0883) & 0.021 & [0.033, 0.444] & 6,337 \\
+Ownership Herfindahl index & 0.3320 (0.1232) & 0.023 & [0.046, 0.586] & 6,337 \\
+\addlinespace[0.3em]
+\multicolumn{5}{l}{\textit{Panel B. Instruments and sample}} \\
 Baseline, qualifying probate orders $\geq$ 1938 & $-$0.139 (0.050) & 0.019 & [-0.242, -0.020] & 6,337 \\
 No probate-date eligibility cutoff & $-$0.138 (0.049) & 0.013 & [-0.245, -0.019] & 6,674 \\
 Including probate modifications & $-$0.141 (0.050) & 0.016 & [-0.206, -0.051] & 6,443 \\
 \shortstack[l]{Reservation $\times$ decade of earliest\\conveyance fixed effects} & $-$0.076 (0.054) & 0.187 & [-0.151, 0.057] & 6,301 \\
-Top five owners' cumulative share & 0.246 (0.088) & 0.021 & [0.033, 0.444] & 6,337 \\
-Ownership Herfindahl index & 0.332 (0.123) & 0.023 & [0.046, 0.586] & 6,337 \\
 Direct-payment leases retained & $-$0.164 (0.051) & 0.011 & [-0.262, -0.047] & 6,968 \\
 No trimming & $-$0.123 (0.050) & 0.031 & [-0.236, -0.021] & 6,499 \\
+\addlinespace[0.3em]
+\multicolumn{5}{l}{\textit{Panel C. Right-of-way and homesite records}} \\
+Indicators as controls, reservation fixed effects & $-$0.139 (0.051) & 0.020 & [-0.242, -0.020] & 6,337 \\
+Indicators as controls, township fixed effects & $-$0.124 (0.037) & 0.002 & [-0.173, -0.053] & 5,953 \\
+Tracts with a record dropped, reservation fixed effects & $-$0.132 (0.060) & 0.036 & [-0.263, 0.013] & 4,065 \\
+Tracts with a record dropped, township fixed effects & $-$0.136 (0.066) & 0.032 & [-0.272, 0.011] & 3,737 \\
+\addlinespace[0.3em]
+\multicolumn{5}{l}{\textit{Panel D. Leases on several tracts added}} \\
+Earliest and latest orders across the lease's tracts & $-$0.147 (0.052) & 0.017 & [-0.244, -0.030] & 7,032 \\
+Acreage-weighted orders & $-$0.151 (0.049) & 0.013 & [-0.245, -0.041] & 7,032 \\

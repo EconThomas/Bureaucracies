@@ -1,0 +1,35 @@
+% table_dollar_scale.tex --- Dollar scale of the IV estimates (new appendix table)
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
+% Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags a26_*: task8_dollar_scale.csv rows C and D, unified_batch_20261128/out/levels_iv.json)
+% include via: \input{table_dollar_scale.tex}
+\begin{table}[H]
+\caption{Dollar Scale of the IV Estimates}
+\label{tab:dollar_scale}
+\footnotesize
+\setlength\extrarowheight{-1pt}
+\setlength{\tabcolsep}{3pt}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{8.4cm}cc}
+\toprule
+ & \shortstack{At the mean\\largest share} & \shortstack{Averaged\\over leases} \\
+\midrule
+\multicolumn{3}{l}{\textit{Panel A. Two-stage least squares of lease income per trust acre in dollars}} \\
+Coefficient on $1/\sqrt{s_{\max}}$ (SE) & \multicolumn{2}{c}{$-$3.042 (1.097)} \\
+Wild-cluster bootstrap $p$ & \multicolumn{2}{c}{0.010} \\
+AR 95\% set & \multicolumn{2}{c}{[-4.116, -0.630]} \\
+Effective $F$ & \multicolumn{2}{c}{93.4} \\
+Hansen $J$ $p$-value & \multicolumn{2}{c}{0.149} \\
+Output gap, percent of mean income & 9.3 & 12.9 \\
+Output gap, dollars per lease-year & 264 & 367 \\
+Output gap, 2025 dollars per lease-year & 390 & 542 \\
+\addlinespace[0.3em]
+\multicolumn{3}{l}{\textit{Panel B. Translation of the log estimate of Table~\ref{tab:table_iv_main}, column 1}} \\
+Output gap, percent of mean income & 10.3 & 14.6 \\
+Output gap, dollars per lease-year & 291 & 413 \\
+Output gap, 2025 dollars per lease-year & 430 & 610 \\
+\bottomrule
+\end{tabular*}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Panel A estimates the specification of Table~\ref{tab:table_iv_main}, column 1, with lease income per trust acre in 2010 dollars as the outcome, on the 6,337 leases of the preferred IV sample. By equation~\eqref{(10)}, the output gap per trust acre at a largest share $s$ is the absolute coefficient times $1/\sqrt{s}-1$. The first column evaluates it at the mean largest share, 0.344, and the second averages it over the leases. Mean income is \$23.04 per trust acre, and the mean lease covers 123.1 trust acres. Panel B applies the log estimate to observed income and trust acreage. The 2025 figures multiply by 1.476, the ratio of the 2025 to the 2010 average of the Consumer Price Index for All Urban Consumers. Standard errors cluster by reservation, and the wild-cluster bootstrap uses 99,999 replications.\end{spacing}}
+\normalsize
+\end{table}

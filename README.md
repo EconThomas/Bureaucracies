@@ -22,26 +22,33 @@ The paper compiles with pdfLaTeX and BibTeX (style `apalike`), on Overleaf or lo
   - Table 5, `table_iv_robust_crowex_short.tex`
   - Table 6, `table4.tex`
   - Table 7, `tableDir.tex`
-  - Table 8, `table_calibration_crowex.tex`
+  - Table 8, `table_mechanism_land_use.tex`
 - Appendix tables (Table A1 is set in `main.tex`):
   - Table A2, `table_leasing_facts.tex`
-  - Table A3, `table_ownership_snapshot_validation.tex`
-  - Table A4, `table_land_characteristics_sensitivity.tex`
-  - Table A5, `table_trust_estate.tex`
-  - Table A6, `table_land_quality_ols.tex`
-  - Table A7, `table_count_iv_robustness.tex`
-  - Table A8, `table_crow_included.tex`
-  - Table A9, `table_instrument_timing.tex`
-  - Table A10, `table_land_quality_sensitivity.tex`
-  - Table A11, `table_iv_additional_diagnostics.tex`
-  - Table A12, `table_iv_outlier_appendix_nocrow.tex`
-  - Table A13, `table_mechanism_owner_count.tex`
-  - Table A14, `table_divided_attention_placebo.tex`
-  - Table A15, `table_majority_threshold.tex`
-  - Table A16, `table5.tex`
-  - Table A17, `play_tribe_dum.tex`
-  - Table A18, `play_tribe4.tex`
-  - Table A19, `table_fee_simple_appendix.tex`
+  - Table A3, `table_sample_waterfall.tex`
+  - Table A4, `table_ownership_snapshot_validation.tex`
+  - Table A5, `table_land_characteristics_sensitivity.tex`
+  - Table A6, `table_trust_estate.tex`
+  - Table A7, `table_land_quality_ols.tex`
+  - Table A8, `table_count_iv_robustness.tex`
+  - Table A9, `table_crow_included.tex`
+  - Table A10, `table_instrument_timing.tex`
+  - Table A11, `table_land_quality_sensitivity.tex`
+  - Table A12, `table_iv_additional_diagnostics.tex`
+  - Table A13, `table_iv_outlier_appendix_nocrow.tex`
+  - Table A14, `table_township_fe.tex`
+  - Table A15, `table_extensive_margin.tex`
+  - Table A16, `table_mechanism_owner_count.tex`
+  - Table A17, `table_divided_attention_placebo.tex`
+  - Table A18, `table_majority_threshold.tex`
+  - Table A19, `table5.tex`
+  - Table A20, `play_tribe_dum.tex`
+  - Table A21, `play_tribe4.tex`
+  - Table A22, `table_fee_simple_appendix.tex`
+  - Table A23, `table_lcc_split.tex`
+  - Table A24, `table_satellite_checks.tex`
+  - Table A25, `table_use_price.tex`
+  - Table A26, `table_dollar_scale.tex`
 - Figures in the text:
   - Figure 1, `fig_instrument_schematic.pdf`
   - Figure 2, `fig_iv_dag.tex` (TikZ)
@@ -51,7 +58,6 @@ The paper compiles with pdfLaTeX and BibTeX (style `apalike`), on Overleaf or lo
   - Figure 6, `fig_spec_curve_panelA.pdf`
   - Figure 7, `tribe_interest.png`
   - Figure 8, `direct.png`
-  - Figure 9, `fig_output_gap_crowex.pdf`
 - Appendix figures:
   - Figure A1, `inc_distr.png`
   - Figure A2, `owners_distr.png`
@@ -59,6 +65,6 @@ The paper compiles with pdfLaTeX and BibTeX (style `apalike`), on Overleaf or lo
   - Figure A4, `tribeint_distr.png`
   - Figure A5, `fig_fs_by_instrument.pdf`
 - `exhibit_A_bia_90day_notice.png`, `exhibit_B_bia_sample_sale_notice_p1.png`, and `exhibit_B_bia_sample_sale_notice_p2.png`: the Bureau of Indian Affairs (BIA) documents reproduced in the appendix on leasing procedures.
-- `table_ssurgo_crowex.tex` and `tableB5short.tex`: kept in the repository but not used by `main.tex`. The first is the former soil table, which Table A4 replaced.
+- `table_ssurgo_crowex.tex`, `tableB5short.tex`, `table_calibration_crowex.tex`, and `fig_output_gap_crowex.pdf`: kept in the repository but not used by `main.tex`. The first is the former soil table, which Table A5 replaced. The last two are the former calibration table and output-gap figure, dropped in November 2026.
 
 The table fragments and the figures come from the authors' analysis code, which is not part of this repository.

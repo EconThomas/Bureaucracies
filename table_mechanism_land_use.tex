@@ -1,0 +1,33 @@
+% table_mechanism_land_use.tex --- Land use and the rent at a given use, PLSS township fixed effects (Table 8)
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
+% Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags t8_*: satellite_pathb_20261124/out/s2 and s3 JSON files, clr_s2 and clr_s3 weakiv sets, Hansen J, s3_composition.json)
+% include via: \estwide{table_mechanism_land_use.tex}{4}{c}
+ & \multicolumn{2}{c}{Township fixed effects} & \multicolumn{2}{c}{Township fixed effects and soil} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Outcome & Estimate & 40 to 20 & Estimate & 40 to 20 \\
+\midrule
+\multicolumn{5}{l}{\textit{Panel A. Rent and its two parts}} \\
+$\ln R$, rent per trust acre & $-$0.1404 (0.0390) & $-$8.8\% & $-$0.1217 (0.0367) & $-$7.7\% \\
+\quad Wild-cluster bootstrap $p$ & 0.001 & & $<$0.001 & \\
+\quad CLR 95\% set & [-0.302, -0.074] & & [-0.314, -0.090] & \\[0.3ex]
+$\ln V_{\text{use}}$, value of the land's use & $-$0.0683 (0.0300) & $-$4.4\% & $-$0.0566 (0.0279) & $-$3.6\% \\
+\quad Wild-cluster bootstrap $p$ & 0.018 & & 0.031 & \\
+\quad CLR 95\% set & [-0.182, -0.010] & & [-0.188, -0.016] & \\[0.3ex]
+$\ln(R/V_{\text{use}})$, rent at a given use & $-$0.0721 (0.0274) & $-$4.6\% & $-$0.0651 (0.0273) & $-$4.2\% \\
+\quad Wild-cluster bootstrap $p$ & 0.007 & & 0.010 & \\
+\quad CLR 95\% set & [-0.154, -0.016] & & [-0.148, -0.016] & \\[0.3ex]
+\addlinespace[0.3em]
+\multicolumn{5}{l}{\textit{Panel B. Land use from satellite data}} \\
+Cultivated share, 2008--2010 & $-$0.0584 (0.0243) & $-$3.83 pp & $-$0.0485 (0.0211) & $-$3.17 pp \\
+\quad Wild-cluster bootstrap $p$ & 0.010 & & 0.012 & \\
+\quad CLR 95\% set & [-0.120, -0.004] & & [-0.114, -0.008] & \\[0.3ex]
+Grain and row-crop share, 2008--2010 & $-$0.0612 (0.0224) & $-$4.01 pp & $-$0.0516 (0.0193) & $-$3.38 pp \\
+\quad Wild-cluster bootstrap $p$ & 0.003 & & 0.004 & \\
+\quad CLR 95\% set & [-0.114, -0.008] & & [-0.110, -0.012] & \\[0.3ex]
+Cropland share, NASS definition & $-$0.0771 (0.0260) & $-$5.05 pp & $-$0.0666 (0.0231) & $-$4.36 pp \\
+\quad Wild-cluster bootstrap $p$ & 0.002 & & 0.002 & \\
+\quad CLR 95\% set & [-0.174, -0.022] & & [-0.174, -0.028] & \\[0.3ex]
+Irrigated share, 2006--2010 & 0.0159 (0.0062) & 1.04 pp & 0.0153 (0.0068) & 1.00 pp \\
+\quad Wild-cluster bootstrap $p$ & 0.016 & & 0.031 & \\
+\quad CLR 95\% set & [0.004, 0.030] & & [0.000, 0.030] & \\[0.3ex]

@@ -1,0 +1,28 @@
+% table_lcc_split.tex --- Cropland and rangeland (new appendix table)
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
+% Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags a23_*: phase1_tests_20261123/out/table_t1.csv, table_t1c.csv, clr_results.csv)
+% include via: \input{table_lcc_split.tex}
+\begin{table}[H]
+\caption{IV Estimates on Cropland and Rangeland}
+\label{tab:lcc_split}
+\footnotesize
+\setlength\extrarowheight{-1pt}
+\setlength{\tabcolsep}{3pt}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{6.0cm}cccccc}
+\toprule
+ & Soil & \shortstack{2SLS coef.\\(SE)} & \shortstack{WB\\$p$} & \shortstack{CLR 95\%\\set} & \shortstack{Eff.\\$F$} & $N$ / $G$ \\
+\midrule
+Cropland, capability class below 5 & No & $-$0.1601 (0.0606) & 0.012 & [-0.380, -0.050] & 86.1 & 4,289 / 43 \\
+ & Yes & $-$0.1404 (0.0588) & 0.021 & [-0.366, -0.044] & 84.6 & 4,237 / 41 \\
+Rangeland, capability class 5 or more & No & $-$0.0078 (0.0821) & 0.926 & [-0.178, 0.234] & 36.3 & 1,933 / 37 \\
+ & Yes & $-$0.0212 (0.0824) & 0.803 & [-0.204, 0.202] & 33.4 & 1,820 / 37 \\
+\addlinespace[0.3em]
+Difference, rangeland minus cropland & No & 0.1523 (0.1169) & 0.200 & & & 6,222 / 44 \\
+Difference, rangeland minus cropland & Yes & 0.1192 (0.1195) & 0.324 & & & 6,057 / 42 \\
+\bottomrule
+\end{tabular*}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Two-stage least-squares regressions of log lease income per trust acre on $1/\sqrt{s_{\max}}$ in the preferred IV sample, split by the tract's dominant nonirrigated land capability class from SSURGO, with the instruments, controls, and fixed effects of Table~\ref{tab:table_iv_main}, column 1. The soil rows add the other three soil measures, standardized, and drop the leases without them. Each split drops reservations with one lease in the group. The difference rows come from one regression that interacts the regressor, the instruments, and the controls with the rangeland indicator, and their $p$-values are conventional cluster-robust ones. Standard errors cluster by reservation, wild-cluster bootstrap $p$-values use 99,999 replications, and the conditional likelihood ratio sets come from Stata \texttt{weakiv}.\end{spacing}}
+\normalsize
+\end{table}

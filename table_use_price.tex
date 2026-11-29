@@ -1,0 +1,49 @@
+% table_use_price.tex --- Use versus price, other specifications and the cropland mix (new appendix table)
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
+% Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags a25_*, t8_comp_*: satellite_pathb_20261124/out/s3/*.json, s3_diag.json, s3_composition.json)
+% include via: \input{table_use_price.tex}
+\begin{table}[H]
+\caption{Land Use and the Rent at a Given Use: Other Specifications and the Cropland Mix}
+\label{tab:use_price}
+\footnotesize
+\setlength\extrarowheight{-1pt}
+\setlength{\tabcolsep}{3pt}
+\noindent\textit{Panel A. Rent and its two parts, other fixed effects and single instruments}\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{3.0cm}cccccc}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) & (6) \\
+\midrule
+$\ln R$ & $-$0.1624 & $-$0.1077 & $-$0.2828 & $-$0.0878 & $-$0.2548 & $-$0.0718 \\
+ & (0.0630) & (0.0552) & (0.0898) & (0.0506) & (0.0738) & (0.0488) \\
+\quad WB $p$ & 0.030 & 0.076 & 0.002 & 0.078 & 0.001 & 0.133 \\[0.3ex]
+$\ln V_{\text{use}}$ & $-$0.0722 & $-$0.0374 & $-$0.1368 & $-$0.0430 & $-$0.1248 & $-$0.0310 \\
+ & (0.0440) & (0.0374) & (0.0585) & (0.0333) & (0.0490) & (0.0319) \\
+\quad WB $p$ & 0.132 & 0.344 & 0.021 & 0.169 & 0.009 & 0.303 \\[0.3ex]
+$\ln(R/V_{\text{use}})$ & $-$0.0902 & $-$0.0703 & $-$0.1459 & $-$0.0448 & $-$0.1300 & $-$0.0408 \\
+ & (0.0354) & (0.0333) & (0.0595) & (0.0364) & (0.0556) & (0.0364) \\
+\quad WB $p$ & 0.019 & 0.046 & 0.019 & 0.219 & 0.018 & 0.263 \\[0.3ex]
+\midrule
+Fixed effects & Reservation & Reservation & Township & Township & Township & Township \\
+Soil measures & No & Yes & No & No & Yes & Yes \\
+Instruments & Both & Both & Earliest & Latest & Earliest & Latest \\
+Leases & 5,507 & 5,507 & 5,235 & 5,235 & 5,235 & 5,235 \\
+\bottomrule
+\end{tabular*}
+\vspace{0.6em}
+\noindent\textit{Panel B. The cropland mix and the rent at a given use, township fixed effects}\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{9.0cm}cc}
+\toprule
+ & No soil measures & Soil measures \\
+\midrule
+2SLS coefficient on the cropland share (NASS definition) & $-$0.0771 (0.0260) & $-$0.0666 (0.0231) \\
+Least-squares slope of $\ln(R/V_{\text{use}})$ on the cropland share & 0.2433 (0.0859) & 0.1924 (0.0907) \\
+Composition part, the product of the two & $-$0.0187 & $-$0.0128 \\
+$\ln(R/V_{\text{use}})$ coefficient (Table~\ref{tab:mechanism}) & $-$0.0721 & $-$0.0651 \\
+Remainder, rent at a given use & $-$0.0533 & $-$0.0523 \\
+Remainder as a share of the $\ln R$ coefficient & 0.38 & 0.43 \\
+\bottomrule
+\end{tabular*}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Panel A repeats the decomposition of Table~\ref{tab:mechanism} with reservation fixed effects, on the 5,507 satellite-sample leases with soil data, and with one instrument within townships, on its 5,235 leases. Columns 1 and 2 use both instruments. Panel B multiplies the two-stage least-squares coefficient on the cropland share, which counts hay and fallow land as cropland, by the least-squares slope of $\ln(R/V_{\text{use}})$ on that share within townships, which has wild-cluster bootstrap $p$-values of 0.009 and 0.041 with 9,999 replications. The product is the part of the $\ln(R/V_{\text{use}})$ coefficient that the cropland mix accounts for. It combines a least-squares slope with a two-stage least-squares coefficient and has no standard error. Standard errors cluster by reservation, and the other wild-cluster bootstrap $p$-values use 99,999 replications.\end{spacing}}
+\normalsize
+\end{table}

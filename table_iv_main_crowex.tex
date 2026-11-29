@@ -1,24 +1,20 @@
-% table_iv_main_crowex.tex --- Main IV estimates, expanded sample, Crow excluded (Table 4)
-% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/crow-reporting-20261122 (Crow reporting batch, November 22, 2026).
+% table_iv_main_crowex.tex --- Main IV estimates, reservation and PLSS township fixed effects (Table 4)
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
 % Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
-% Source: results_pass_outputs_expanded_sample/csv/task2_main_iv.csv (least-squares standard errors after decision 11)
-% include via: \estwide{table_iv_main_crowex.tex}{2}{c}
- & Coefficient & WB $p$ / AR 95\% \\
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags t4_c1 to t4_c5: task2_main_iv.csv, task5_land_iv.csv, Phase 1 t2d_*.json, Stata weakiv CLR sets, Hansen J)
+% include via: \estwide{table_iv_main_crowex.tex}{5}{c}
+ & (1) & (2) & (3) & (4) & (5) \\
 \midrule
-$1/\sqrt{s_{\max}}$ (eq.~9) & $-$0.1388 & 0.019 \\
- & (0.0504) & [-0.242, -0.020] \\[0.3ex]
-$s_{\max}$ & 0.4016 & 0.020 \\
- & (0.1456) & [0.061, 0.684] \\[0.3ex]
-$1/s_{\max}$ & $-$0.0326 & 0.020 \\
- & (0.0120) & [-0.058, -0.005] \\[0.3ex]
-$\sqrt{\text{owners}}$ (eq.~5) & $-$0.0141 & 0.023 \\
- & (0.0051) & [-0.026, -0.002] \\[0.3ex]
-$\ln(\text{owners})$ & $-$0.0334 & 0.024 \\
- & (0.0123) & [-0.061, -0.004] \\[0.3ex]
+$1/\sqrt{s_{\max}}$ (eq.~9) & $-$0.1388 & $-$0.0941 & $-$0.1261 & $-$0.1422 & $-$0.1229 \\
+ & (0.0504) & (0.0434) & (0.0364) & (0.0353) & (0.0340) \\[0.3ex]
+Wild-cluster bootstrap $p$ & 0.019 & 0.046 & 0.002 & $<$0.001 & $<$0.001 \\
+CLR 95\% set & [-0.266, -0.022] & [-0.220, -0.010] & [-0.216, -0.036] & [-0.268, -0.070] & [-0.274, -0.074] \\
+Effective $F$ & 93.4 & 87.4 & 78.6 & 76.2 & 74.8 \\
+Hansen $J$ $p$-value & 0.352 & 0.055 & 0.182 & 0.063 & 0.029 \\
+Change, 40 to 20 percent & $-$8.7\% & $-$6.0\% & $-$7.9\% & $-$8.9\% & $-$7.7\% \\
 \midrule
-Same-sample OLS: $1/\sqrt{s_{\max}}$ & $-$0.0305 & 0.051 \\
- & (0.0135) & \\[0.3ex]
-Effective $F$ ($1/\sqrt{s_{\max}}$ row) & \multicolumn{2}{c}{93.4} \\
-Over-id $p$ range & \multicolumn{2}{c}{[0.219, 0.739]} \\
-Observations & \multicolumn{2}{c}{6,337} \\
-Reservations & \multicolumn{2}{c}{44} \\
+Fixed effects & Reservation & Reservation & Township & Township & Township \\
+Soil measures & No & Yes & No & No & Yes \\
+Leases & 6,337 & 6,039 & 5,953 & 5,766 & 5,766 \\
+Townships & & & 810 & 793 & 793 \\
+Reservations & 44 & 42 & 41 & 39 & 39 \\
