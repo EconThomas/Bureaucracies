@@ -1,0 +1,49 @@
+% table_satellite_checks.tex --- Satellite polygons and county rents (new appendix table)
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
+% Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags a24_*: satellite_pathb_20261124/out/s0b_iou_summary.csv, s0b_area_audit.json, s3_vuse_log.json)
+% include via: \input{table_satellite_checks.tex}
+\begin{table}[H]
+\caption{Satellite Sample: Polygon Checks and County Rents}
+\label{tab:satellite_checks}
+\footnotesize
+\setlength\extrarowheight{-1pt}
+\setlength{\tabcolsep}{3pt}
+\noindent\textit{Panel A. Position: subdivided against BLM polygons}\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{7.4cm}cccc}
+\toprule
+Polygon, sections compared & Parcels & Median IoU & 10th percentile & IoU of 0.9 or more \\
+\midrule
+Quarter-quarter, all sections & 3,015 & 0.9950 & 0.916 & 90.9\% \\
+Quarter-quarter, sections on the north or west line & 1,013 & 0.9919 & 0.891 & 89.4\% \\
+Quarter-quarter, interior sections & 2,002 & 0.9962 & 0.934 & 91.6\% \\
+Half of a quarter, all sections & 1,158 & 0.9970 & 0.980 & 97.6\% \\
+Half section, all sections & 269 & 0.9997 & 0.997 & 99.3\% \\
+\bottomrule
+\end{tabular*}
+\vspace{0.6em}
+\noindent\textit{Panel B. Area: subdivided polygon against TAAMS acreage}\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{6.4cm}cccc}
+\toprule
+Resolution of the tract's parcels & Tracts & Median ratio & Within 25 percent & Within 10 percent \\
+\midrule
+Quarter-quarter & 1,121 & 1.001 & 1,091 & 95.8\% \\
+Quarter section & 1,637 & 1.000 & 1,604 & 96.3\% \\
+Section & 3,472 & 1.000 & 2,969 & 82.2\% \\
+All geolocated tracts & 6,230 & 1.000 & 5,664 & 88.3\% \\
+\bottomrule
+\end{tabular*}
+\vspace{0.6em}
+\noindent\textit{Panel C. NASS county cash rents assigned to the 5,664 subdivided tracts}\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{3.6cm}cccccc}
+\toprule
+Land use & County & \shortstack{District's\\other counties} & District & State & \shortstack{Mean rent\\(\$/acre)} & \shortstack{Mean share\\of area} \\
+\midrule
+Irrigated cropland & 2,247 & 2,811 & 340 & 266 & 73.55 & 0.044 \\
+Nonirrigated cropland & 5,208 & 212 & 91 & 150 & 37.42 & 0.361 \\
+Pastureland & 5,570 & 0 & 0 & 94 & 12.79 & 0.595 \\
+\bottomrule
+\end{tabular*}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Panel A compares our polygons with the quarter-quarter polygons that the Bureau of Land Management (BLM) publishes in Montana, Oregon, South Dakota, and Washington, by intersection over union (IoU). Our polygons split each BLM section into quarter-quarters under the 20-chain rule of the survey manual, which assigns any excess or deficiency to the lots on the north and west lines. Panel B compares the area of each tract's subdivided polygon with its acreage in TAAMS. The 5,664 tracts within 25 percent form the satellite sample. Panel C counts the tracts by the most specific level of the NASS cash-rent estimate published in 2008, 2009, or 2010, with the mean assigned rent and the mean share of tract area in each use. Three tracts without a nonirrigated estimate take the irrigated rent.\end{spacing}}
+\normalsize
+\end{table}

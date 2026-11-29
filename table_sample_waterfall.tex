@@ -1,0 +1,45 @@
+% table_sample_waterfall.tex --- Sample construction (new appendix table)
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
+% Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags a3_*: prep_unified_batch_20261124/out/waterfall_raw.csv and waterfall.csv)
+% include via: \input{table_sample_waterfall.tex}
+\begin{table}[H]
+\caption{Sample Construction}
+\label{tab:sample_waterfall}
+\footnotesize
+\setlength\extrarowheight{-1pt}
+\setlength{\tabcolsep}{3pt}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{9.6cm}ccc}
+\toprule
+Step & Dropped & Leases & Reservations \\
+\midrule
+Agricultural lease records in TAAMS, all dates & & 22,755 & \\
+Effective date from 2006 to 2010 & & 19,645 & \\
+Appeal and third-party records dropped & & 19,644 & \\
+\addlinespace[0.2em]
+Agricultural leases, 2006--2010, in the lease build &  & 19,644 & 76 \\
+F1. The lease covers more than one tract & 2,779 & 16,865 & 72 \\
+F2. Its tract does not have exactly one agricultural lease with income & 4,421 & 12,444 & 58 \\
+F3. Wholly tribal tract, or a government or administrative owner & 2,556 & 9,888 & 57 \\
+F4. Lease income is zero & 271 & 9,617 & 57 \\
+F5. Trust acreage is zero, or term, resource code, or size is missing & 2 & 9,615 & 57 \\
+F6. Income per trust acre outside the 1st to 99th percentiles & 200 & 9,415 & 56 \\
+F7. Fee-simple share of 0.99 or more & 0 & 9,415 & 56 \\
+F8. Public-domain land area & 6 & 9,409 & 52 \\
+\textit{Constructed sample (Table 1)} &  & 9,409 & 52 \\
+\addlinespace[0.2em]
+F9. The tract has one owner & 740 & 8,669 & 52 \\
+F10. Reservation with a single multi-owner lease & 7 & 8,662 & 45 \\
+F11. Crow Reservation & 1,005 & 7,657 & 44 \\
+F12. Any income paid directly to owners & 697 & 6,960 & 44 \\
+F13. Trust estate code other than S, B, D, or E & 0 & 6,960 & 44 \\
+F14. Earliest or latest qualifying probate order missing & 286 & 6,674 & 44 \\
+F15. Earliest or latest qualifying probate order before 1938 & 337 & 6,337 & 44 \\
+F16. Reservation with a single remaining lease & 0 & 6,337 & 44 \\
+\textit{Preferred IV sample} &  & 6,337 & 44 \\
+\bottomrule
+\end{tabular*}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Each row applies one rule to the leases that remain after the rows above it. The first three rows count agricultural lease records in the TAAMS extract. Rule F2 drops 4,421 leases. Of these, 1,471 lie on tracts with no agricultural lease that has income, and 2,945 lie on tracts with another income-producing agricultural lease whose term overlaps theirs. Three are an expired lease and its successor, and two lack a date. Rule F8 drops six leases on four land areas that TAAMS names as public domain. Rules F9 to F16 apply to the 9,409 leases of the constructed sample.\end{spacing}}
+\normalsize
+\end{table}

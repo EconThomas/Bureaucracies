@@ -1,0 +1,39 @@
+% table_township_fe.tex --- Township fixed effects and single instruments (new appendix table)
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
+% Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
+% Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags a14_*: task2_main_iv.csv, task5_land_iv.csv, Phase 1 t2d_*.json and t2e_*.json, weakiv sets, Hansen J)
+% include via: \input{table_township_fe.tex}
+\begin{table}[H]
+\caption{Township Fixed Effects, Soil Measures, and Single Instruments}
+\label{tab:township_fe}
+\scriptsize
+\setlength\extrarowheight{-1pt}
+\setlength{\tabcolsep}{3pt}
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{3.1cm}ccccccccc}
+\toprule
+Sample & FE & Soil & \shortstack{2SLS coef.\\(SE)} & \shortstack{WB\\$p$} & \shortstack{AR 95\%\\set} & \shortstack{CLR 95\%\\set} & \shortstack{Eff.\\$F$} & \shortstack{Hansen\\$J$ $p$} & $N$ \\
+\midrule
+\multicolumn{10}{l}{\textit{Panel A. Earliest and latest qualifying probate orders}} \\
+Preferred sample & Reservation & No & $-$0.1388 (0.0504) & 0.019 & [-0.294, 0.000] & [-0.266, -0.022] & 93.4 & 0.352 & 6,337 \\
+Common sample & Reservation & No & $-$0.1462 (0.0497) & 0.014 & [-0.284, -0.030] & [-0.282, -0.032] & 89.2 & 0.129 & 6,039 \\
+Common sample & Reservation & Yes & $-$0.0941 (0.0434) & 0.046 & [-0.194, -0.028] & [-0.220, -0.010] & 87.4 & 0.055 & 6,039 \\
+Township sample & Reservation & No & $-$0.1660 (0.0557) & 0.014 & [-0.348, -0.014] & [-0.316, -0.036] & 91.5 & 0.315 & 5,953 \\
+Township sample & Township & No & $-$0.1261 (0.0364) & 0.002 & [-0.222, -0.030] & [-0.216, -0.036] & 78.6 & 0.182 & 5,953 \\
+Common township sample & Reservation & No & $-$0.1783 (0.0535) & 0.008 & [-0.354, -0.052] & [-0.342, -0.060] & 87.1 & 0.172 & 5,766 \\
+Common township sample & Reservation & Yes & $-$0.1290 (0.0468) & 0.017 & [-0.266, -0.046] & [-0.286, -0.040] & 85.5 & 0.087 & 5,766 \\
+Common township sample & Township & No & $-$0.1422 (0.0353) & $<$0.001 & [-0.242, -0.078] & [-0.268, -0.070] & 76.2 & 0.063 & 5,766 \\
+Common township sample & Township & Yes & $-$0.1229 (0.0340) & $<$0.001 & [-0.206, -0.094] & [-0.274, -0.074] & 74.8 & 0.029 & 5,766 \\
+\addlinespace[0.3em]
+\multicolumn{10}{l}{\textit{Panel B. One instrument, township fixed effects}} \\
+Township sample, earliest order & Township & No & $-$0.2200 (0.0889) & 0.015 & \multicolumn{2}{c}{[-0.422, -0.038]} & 47.6 & -- & 5,953 \\
+Township sample, latest order & Township & No & $-$0.0901 (0.0390) & 0.018 & \multicolumn{2}{c}{[-0.180, -0.014]} & 91.5 & -- & 5,953 \\
+Common township sample, earliest order & Township & No & $-$0.2746 (0.0837) & $<$0.001 & \multicolumn{2}{c}{[-0.486, -0.120]} & 46.1 & -- & 5,766 \\
+Common township sample, latest order & Township & No & $-$0.0916 (0.0413) & 0.017 & \multicolumn{2}{c}{[-0.192, -0.014]} & 91.1 & -- & 5,766 \\
+Common township sample, earliest order & Township & Yes & $-$0.2510 (0.0738) & $<$0.001 & \multicolumn{2}{c}{[-0.458, -0.130]} & 45.4 & -- & 5,766 \\
+Common township sample, latest order & Township & Yes & $-$0.0732 (0.0393) & 0.056 & \multicolumn{2}{c}{[-0.168, 0.000]} & 90.0 & -- & 5,766 \\
+\bottomrule
+\end{tabular*}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Two-stage least-squares regressions of log lease income per trust acre on $1/\sqrt{s_{\max}}$ with the lease controls and signing-year fixed effects of Table~\ref{tab:table_iv_main}. The common sample holds the 6,039 leases with complete soil and terrain data. A township sample keeps the leases that share a township of the Public Land Survey System with another sample lease, 5,953 leases in 810 townships, or 5,766 in 793 townships on the common sample. The soil rows add the four soil measures, standardized. Standard errors cluster by reservation, and wild-cluster bootstrap $p$-values use 99,999 replications. The Anderson--Rubin and CLR sets come from Stata \texttt{weakiv}, with the variance computed under the null, and coincide with one instrument. The Wald form of ivDiag gives [$-$0.242, $-$0.020] for the first row and an empty set for the last row of Panel A.\end{spacing}}
+\normalsize
+\end{table}

@@ -13,26 +13,26 @@
 \centering
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{3.5cm}cccccc}
 \toprule
- & \shortstack{2SLS coef.\\(SE)} & \shortstack{WB\\$p$} & \shortstack{AR 95\%\\CI} & \shortstack{Eff.\\$F$} & \shortstack{Over-id\\$p$} & $N$ / $G$ \\
+ & \shortstack{2SLS coef.\\(SE)} & \shortstack{WB\\$p$} & \shortstack{AR 95\%\\CI} & \shortstack{Eff.\\$F$} & \shortstack{Hansen\\$J$ $p$} & $N$ / $G$ \\
 \midrule
 \multicolumn{7}{l}{\textit{Panel A. Endogenous measure: $\ln(\text{owners})$}} \\
-All owner counts & $-0.0334$ (0.0123) & 0.024 & $[-0.061,-0.004]$ & 1054.8 & 0.566 & 6,337 / 44 \\
-2--30 owners & $-0.0573$ (0.0321) & 0.116 & $[-0.132,0.012]$ & 506.5 & 0.452 & 4,181 / 43 \\
-More than 30 owners & $-0.0758$ (0.0587) & 0.206 & $[-0.222,0.063]$ & 74.9 & 0.645 & 2,152 / 39 \\
+All owner counts & $-0.0334$ (0.0123) & 0.024 & $[-0.061,-0.004]$ & 1054.8 & 0.613 & 6,337 / 44 \\
+2--30 owners & $-0.0573$ (0.0321) & 0.116 & $[-0.132,0.012]$ & 506.5 & 0.449 & 4,181 / 43 \\
+More than 30 owners & $-0.0758$ (0.0587) & 0.206 & $[-0.222,0.063]$ & 74.9 & 0.630 & 2,152 / 39 \\
 Difference, more than 30 minus 2--30 & $-0.0185$ (0.0634) & 0.772 & & & & 6,333 / 44 \\
 \addlinespace[0.4em]
 \multicolumn{7}{l}{\textit{Panel B. Endogenous measure: $\sqrt{\text{owners}}$}} \\
-All owner counts & $-0.0141$ (0.0051) & 0.023 & $[-0.026,-0.002]$ & 513.4 & 0.739 & 6,337 / 44 \\
-2--30 owners & $-0.0383$ (0.0212) & 0.112 & $[-0.088,0.008]$ & 538.3 & 0.491 & 4,181 / 43 \\
-More than 30 owners & $-0.0159$ (0.0125) & 0.215 & $[-0.048,0.013]$ & 68.2 & 0.625 & 2,152 / 39 \\
+All owner counts & $-0.0141$ (0.0051) & 0.023 & $[-0.026,-0.002]$ & 513.4 & 0.766 & 6,337 / 44 \\
+2--30 owners & $-0.0383$ (0.0212) & 0.112 & $[-0.088,0.008]$ & 538.3 & 0.487 & 4,181 / 43 \\
+More than 30 owners & $-0.0159$ (0.0125) & 0.215 & $[-0.048,0.013]$ & 68.2 & 0.608 & 2,152 / 39 \\
 Difference, more than 30 minus 2--30 & $0.0224$ (0.0233) & 0.362 & & & & 6,333 / 44 \\
 \addlinespace[0.4em]
 \multicolumn{7}{l}{\textit{Panel C. Endogenous measure: $1/\sqrt{s_{\max}}$}} \\
-All owner counts & $-0.1388$ (0.0504) & 0.019 & $[-0.242,-0.020]$ & 93.4 & 0.275 & 6,337 / 44 \\
-2--30 owners & $-0.1707$ (0.1135) & 0.167 & $[-0.320,0.086]$ & 71.3 & 0.094 & 4,181 / 43 \\
-More than 30 owners & $-0.2416$ (0.1685) & 0.143 & $[-0.730,0.223]$ & 14.1 & 0.790 & 2,152 / 39 \\
+All owner counts & $-0.1388$ (0.0504) & 0.019 & $[-0.242,-0.020]$ & 93.4 & 0.352 & 6,337 / 44 \\
+2--30 owners & $-0.1707$ (0.1135) & 0.167 & $[-0.320,0.086]$ & 71.3 & 0.105 & 4,181 / 43 \\
+More than 30 owners & $-0.2416$ (0.1685) & 0.143 & $[-0.730,0.223]$ & 14.1 & 0.791 & 2,152 / 39 \\
 \bottomrule
 \end{tabular*}
-\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Two-stage least-squares estimates of log lease income per trust acre in the preferred IV sample, with the instruments, controls, and fixed effects of Table~\ref{tab:table_iv_main}. Each row changes the ownership measure or restricts the sample by owner count, and the owner-range samples drop reservations with one lease in the range. The difference rows come from one regression on both ranges in which every fixed effect, control, and instrument is interacted with an indicator for more than 30 owners. Standard errors cluster by reservation, wild-cluster bootstrap $p$-values use 99,999 replications, and Anderson--Rubin intervals are weak-instrument-robust 95 percent sets. Over-identification $p$-values are Sargan tests.\end{spacing}}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Two-stage least-squares estimates of log lease income per trust acre in the preferred IV sample, with the instruments, controls, and fixed effects of Table~\ref{tab:table_iv_main}, column 1. Each row changes the ownership measure or restricts the sample by owner count, and the owner-range samples drop reservations with one lease in the range. The difference rows come from one regression on both ranges in which every fixed effect, control, and instrument is interacted with an indicator for more than 30 owners. Standard errors cluster by reservation, wild-cluster bootstrap $p$-values use 99,999 replications, and Anderson--Rubin intervals are weak-instrument-robust 95 percent sets. Over-identification $p$-values are cluster-robust Hansen $J$ tests.\end{spacing}}
 \normalsize
 \end{table}
