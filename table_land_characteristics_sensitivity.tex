@@ -1,5 +1,5 @@
 % table_land_characteristics_sensitivity.tex --- Land characteristics and IV sensitivity (Table A2)
-% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/rewrite-expanded-20261121 (step 2 of the rewrite).
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/refine-fixes-20261208 (refine batch, December 8, 2026).
 % Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
 % Source: results_pass_outputs_expanded_sample/csv/task5_land_iv.csv (role estimate), task5_balance.csv (role estimate, Crow excluded), task10_clr.csv (a2 rows)
 % include via: \input{table_land_characteristics_sensitivity.tex}
@@ -36,6 +36,6 @@ Rangeland productivity & $-0.0231$ & 0.286 & $0.0239$ & 0.119 \\
 Available water storage & $0.0061$ & 0.797 & $-0.0223$ & 0.143 \\
 \shortstack[l]{Nonirrigated land\\capability class} & $-0.0137$ & 0.530 & $0.0263$ & 0.010 \\
 \bottomrule \end{tabular*}
-\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Panel A adds to the preferred specification either the terrain-and-texture battery, the four measures of Panel B, or the soil battery, the four of Panel C, which change with a tract's history only through mapped erosion and drainage phases. The first soil measure is the National Commodity Crop Productivity Index (NCCPI). In the terrain-and-texture row the instruments disagree, with a Hansen $J$ $p$-value of 0.021, so the Anderson--Rubin test rejects every coefficient value and its set is empty. Panels B and C report partial correlations of each measure with each instrument, net of the fixed effects and lease controls. Panel C uses the 6,059 leases with the four soil measures, 20 more than the 6,039 of Panels A and B, which also require surface sand and clay. Standard errors cluster by reservation, and wild-cluster bootstrap $p$-values use 99,999 replications.\end{spacing}}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Panel A adds to the preferred specification either the terrain-and-texture battery, the four measures of Panel B, or the soil battery, the four of Panel C, which change with a tract's history only through mapped erosion and drainage phases. The first soil measure is the National Commodity Crop Productivity Index (NCCPI). In the terrain-and-texture row the two instruments disagree, so the Wald-form Anderson--Rubin test rejects every candidate coefficient and its set is empty. The Hansen $J$ $p$-value in that row is 0.021. Panels B and C report partial correlations of each measure with each instrument, net of the fixed effects and lease controls. Panel C uses the 6,059 leases with the four soil measures, 20 more than the 6,039 of Panels A and B, which also require surface sand and clay. Standard errors cluster by reservation, and wild-cluster bootstrap $p$-values use 99,999 replications.\end{spacing}}
 \normalsize
 \end{table}

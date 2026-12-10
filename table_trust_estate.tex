@@ -1,5 +1,5 @@
 % table_trust_estate.tex --- Trust estate of the tract, rent, and the probate instruments (new appendix table, decision 5b)
-% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/rewrite-expanded-20261121 (step 2 of the rewrite).
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/refine-fixes-20261208 (refine batch, December 8, 2026).
 % Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
 % Source: results_pass_outputs_surface_review/csv/task1_ols_b_indicator.csv, task4_membership.csv (regressions 4.2, 4.3)
 % Source: results_pass_outputs_expanded_sample/csv/task2_comparison_rows.csv (rows A, C, D), task2_main_iv.csv (noboth, maxshare_one_sqrt)
@@ -29,6 +29,6 @@ Difference, B minus S & 0.1384 (0.1192) & 0.252 &  & 6,337 & 44 \\
 Pooled, without the B-tract indicator & $-$0.1324 (0.0532) & 0.032 & [-0.242, -0.002] & 6,337 & 44 \\
 Pooled, preferred specification & $-$0.1388 (0.0504) & 0.019 & [-0.242, -0.020] & 6,337 & 44 \\
 \bottomrule \end{tabular*}
-\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: An S tract's trust estate holds the surface only, and a B tract's holds the surface and the minerals. All regressions include reservation and lease-signing-year fixed effects, and the first row of Panel A adds lease term, fee-simple share, and log tract acreage. The S-tract rows regress an S-tract indicator on both instruments, and the mineral rows an indicator for an overlapping mineral encumbrance, with the lease controls. In Panel B, the difference row interacts $1/\sqrt{s_{\max}}$ with the B-tract indicator, with a cluster-robust $p$-value. Standard errors cluster by reservation, and wild-cluster bootstrap $p$-values use 9,999 replications in Panel A and 99,999 in Panel B.\end{spacing}}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: An S tract's trust estate holds the surface only, and a B tract's holds the surface and the minerals. All regressions include reservation and lease-signing-year fixed effects, and the first row of Panel A adds lease term, fee-simple share, and log tract acreage. The S-tract rows regress an S-tract indicator on both instruments without the lease controls, and the mineral rows regress an indicator for an overlapping mineral encumbrance on both instruments with the lease controls and the B-tract indicator. In Panel B, the difference row uses both probate instruments and their products with the B-tract indicator as instruments for $1/\sqrt{s_{\max}}$ and its product with that indicator. S and B tracts share the fixed effects and lease controls, so the difference does not equal the gap between the two rows above it, and its $p$-value is cluster-robust. Standard errors cluster by reservation, and wild-cluster bootstrap $p$-values use 9,999 replications in Panel A and 99,999 in Panel B.\end{spacing}}
 \normalsize
 \end{table}

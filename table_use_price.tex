@@ -1,5 +1,5 @@
 % table_use_price.tex --- Use versus price, other specifications and the cropland mix (new appendix table)
-% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/unified-batch-20261128 (unified batch, November 28, 2026).
+% Written by manuscript_rewrite_20261121/code/make_exhibits.py on the branch work/refine-fixes-20261208 (refine batch, December 8, 2026).
 % Every printed number is asserted against its source; log: manuscript_rewrite_20261121/exhibits_check_log.csv.
 % Source: unified_batch_20261128/out/csv/ub_exhibits.csv (tags a25_*, t8_comp_*: satellite_pathb_20261124/out/s3/*.json, s3_diag.json, s3_composition.json)
 % include via: \input{table_use_price.tex}
@@ -44,6 +44,6 @@ Remainder, rent at a given use & $-$0.0533 & $-$0.0523 \\
 Remainder as a share of the $\ln R$ coefficient & 0.38 & 0.43 \\
 \bottomrule
 \end{tabular*}
-\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Panel A repeats the decomposition of Table~\ref{tab:mechanism} with reservation fixed effects, on the 5,507 satellite-sample leases with soil data, and with one instrument within townships, on its 5,235 leases. Columns 1 and 2 use both instruments. Panel B multiplies the two-stage least-squares coefficient on the cropland share, which counts hay and fallow land as cropland, by the least-squares slope of $\ln(R/V_{\text{use}})$ on that share within townships, which has wild-cluster bootstrap $p$-values of 0.009 and 0.041 with 9,999 replications. The product is the part of the $\ln(R/V_{\text{use}})$ coefficient that the cropland mix accounts for. It combines a least-squares slope with a two-stage least-squares coefficient and has no standard error. Standard errors cluster by reservation, and the other wild-cluster bootstrap $p$-values use 99,999 replications.\end{spacing}}
+\parbox{1\textwidth}{\begin{spacing}{0.8}\small\noindent Notes: Panel A repeats the decomposition of Table~\ref{tab:mechanism} with reservation fixed effects, on the 5,507 satellite-sample leases with soil data, and with one instrument within townships, on its 5,235 leases. Panel B multiplies the two-stage least-squares coefficient on the cropland share, which counts hay and fallow land as cropland, by the least-squares slope of $\ln(R/V_{\text{use}})$ on that share. The slope regression has township and lease-signing-year fixed effects and the four lease controls, adds the four soil measures in the second column, clusters by reservation, and does not include $1/\sqrt{s_{\max}}$. Its wild-cluster bootstrap $p$-values are 0.009 and 0.041 with 9,999 replications. The product, the part of the $\ln(R/V_{\text{use}})$ coefficient that the cropland mix accounts for, has no standard error. Standard errors cluster by reservation, and the other wild-cluster bootstrap $p$-values use 99,999 replications.\end{spacing}}
 \normalsize
 \end{table}
